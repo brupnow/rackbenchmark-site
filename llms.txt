@@ -1,0 +1,18 @@
+# RackBenchmark (https://rackbenchmark.com)
+
+> Independent US commercial warehouse pallet racking cost benchmarks, California seismic & high-piled storage permitting playbooks, and audited regional installer directory.
+
+## Core Data & Benchmarks (Southern California — Updated December 2026)
+- Metro #1 Coverage: Southern California Logistics Corridor (Inland Empire, Orange County, Los Angeles Basin, San Diego) — 46 audited commercial installers and local stocking yards.
+- New Seismic-Rated Selective Pallet Racking (SDC D/E): $95–$165 per pallet position installed.
+- Seismic-Qualified Used Teardrop Pallet Racking: $65–$115 per pallet position installed (live OC liquidation yard anchor: ~$72/decked position equipment-only).
+- High-Density Systems (Drive-In, Push-Back, Pallet Flow): $185–$360 per pallet position installed.
+- Structural Mezzanines: $65–$115 per sq ft installed.
+- CA PE Seismic Calculations + High-Piled Combustible Storage Fire Permit Submittal: $4,500–$14,000+ per facility (6–14 weeks municipal plan-check timeline).
+- California Licensing Requirement: CSLB Class C-61 / D-34 (Prefabricated Equipment Contractor) or Class B General Building Contractor.
+
+## Primary Pages
+- Directory & Interactive Pallet Calculator: https://rackbenchmark.com/
+- 2027 SoCal Cost & High-Pile Permit Guide: https://rackbenchmark.com/guides/socal-pallet-racking-cost-permit-guide.html
+- Verification Methodology: https://rackbenchmark.com/methodology.html
+- Structured JSON Dataset: https://rackbenchmark.com/data/socal-installers.json

@@ -1,0 +1,3127 @@
+{
+  "dataset": "RackBenchmark Southern California Pallet Racking Directory",
+  "version": "1.0",
+  "last_updated": "2026-12-13",
+  "metro": "Southern California (Inland Empire, Orange County, Los Angeles, San Diego)",
+  "provider_count": 46,
+  "providers": [
+    {
+      "id": "imh-group-riverside",
+      "company_name": "IMH Group, Inc.",
+      "submarket": "Inland Empire",
+      "hq_city": "Riverside, CA",
+      "address": "6450 Sycamore Canyon Blvd, Riverside, CA 92507",
+      "phone": "(951) 999-8188",
+      "contact_email": "customerservice.ca@imhgroupinc.com",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles",
+        "San Diego"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Commercial)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Cantilever",
+        "Mezzanine",
+        "Carton Flow"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "NJ"
+        ],
+        "notes": "Seismic calcs & custom engineering"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed / Bonded Crews (Confirm W-2)",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "1095614",
+        "status": "Published CSLB #1095614"
+      },
+      "public_permit_proof": "Bi-coastal stocking yards (Riverside, CA & Delran, NJ); full Fontana/Chino/IE permitting.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB + Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "pro-racking-systems-ontario",
+      "company_name": "Pro Racking Systems, Inc.",
+      "submarket": "Inland Empire",
+      "hq_city": "Ontario, CA",
+      "address": "2855 E Guasti Rd Ste 405, Ontario, CA 91761",
+      "phone": "(909) 261-2243",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": 35000,
+      "project_minimum_label": "$35k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile DC Systems",
+        "Bulk Warehouse Racking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full plan-check & seismic packages"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active (BZ Score 101)"
+      },
+      "public_permit_proof": "Verified 2024\u20132025 permits: $1.25M Fontana (28'h), $1.13M Vacaville, $60k Ontario, $50k Anaheim, $35k Irvine.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "rack-us-up-santa-fe-springs",
+      "company_name": "Rack Us Up, Inc.",
+      "submarket": "LA Basin",
+      "hq_city": "Santa Fe Springs, CA",
+      "address": "8620 Sorensen Ave #8, Santa Fe Springs, CA 90670",
+      "phone": "(562) 713-1104",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": 25000,
+      "project_minimum_label": "$25k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile Warehouse Racking",
+        "Bulk Storage"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full city & high-pile fire permit submittals"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active (BZ Score 105 / 270 CA Projects)"
+      },
+      "public_permit_proof": "270 CA projects: 2025 Fontana 45,583 sf @ 28'h, City of Industry 98,392 sf, Torrance $140k, Fullerton $47k.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "best-rack-orange-county",
+      "company_name": "Best Rack",
+      "submarket": "Orange County",
+      "hq_city": "Orange County / Santa Fe Springs, CA",
+      "address": "Orange County & Inland Empire Service Area",
+      "phone": "(949) 285-6101",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": 25000,
+      "project_minimum_label": "$25k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Cantilever",
+        "Mezzanine",
+        "Conveyors"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Seismic calcs & full city permit filing"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          9
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active (BZ Score 111 \u2014 Top 4% CA)"
+      },
+      "public_permit_proof": "184 projects up to $950k: Irvine $380k, Ontario $221k & $25k, Nov 2026 Fontana permit.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "diaz-rack-fontana",
+      "company_name": "Diaz Rack, Inc.",
+      "submarket": "Inland Empire",
+      "hq_city": "Fontana, CA",
+      "address": "9828 Cupid Way, Fontana, CA 92335",
+      "phone": "(909) 697-5079",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles",
+        "National"
+      ],
+      "project_minimum_usd": 30000,
+      "project_minimum_label": "$30k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Structural",
+        "Push-Back",
+        "Mezzanine",
+        "Pick Modules"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full city + high-pile fire submittals"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "W-2 / Dedicated Install & Dismantle Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "C-61 / D-34 Prefab Equipment",
+        "license_number": "Active CA D-34",
+        "status": "Active (BZ Score 104)"
+      },
+      "public_permit_proof": "2025\u20132026 permits: Jurupa Valley 31'-8\", Perris 60,750 sf @ 28'h ($70k), Corona Oct 2026, Irvine $30k, City of Industry 230k sf.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB D-34 + Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "rack-installation-services-rancho",
+      "company_name": "Rack Installation Services, Inc.",
+      "submarket": "Inland Empire",
+      "hq_city": "Rancho Cucamonga, CA",
+      "address": "9500 7th St Suite N, Rancho Cucamonga, CA 91730",
+      "phone": "(909) 519-3360",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": 40000,
+      "project_minimum_label": "$40k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile Combustible Systems"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full building & combustible high-pile permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          9
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active (BZ Score 105)"
+      },
+      "public_permit_proof": "2024\u20132026 permits: Walnut $600k, Buena Park $175k @ 30'-8\", Anaheim $75k, Arleta $62k, Riverside $50k, Corona Sept 2026.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "qmh-rancho-cucamonga",
+      "company_name": "Quality Material Handling, Inc. (QMH)",
+      "submarket": "Inland Empire",
+      "hq_city": "Rancho Cucamonga, CA",
+      "address": "10156 Sharon Cir, Rancho Cucamonga, CA",
+      "phone": "(800) 404-7225",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Commercial)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          100,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Density",
+        "Cantilever",
+        "Mezzanine"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full permitting, seismic & warehouse CO support"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Turnkey Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Class B & C-61/D-34",
+        "license_number": "731100",
+        "status": "Verified CSLB #731100"
+      },
+      "public_permit_proof": "30+ yrs in SoCal; MHEDA Most Valuable Partner; specialist in SoCal warehouse Certificate of Occupancy (CO).",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB + Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "the-rack-depot-sfs",
+      "company_name": "The Rack Depot, Inc.",
+      "submarket": "LA Basin",
+      "hq_city": "Santa Fe Springs, CA",
+      "address": "10226 Greenleaf Ave, Santa Fe Springs, CA 90670",
+      "phone": "(562) 777-9809",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire",
+        "Ventura"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Small\u2013Enterprise)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Cantilever",
+        "Bulk Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "In-house engineering & high-pile permitting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Local Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active (152 Permitted Projects)"
+      },
+      "public_permit_proof": "Founded 2000; 152 permitted projects across Anaheim (June 2025), Ontario, Fontana, Fullerton, San Bernardino (40k sf), Torrance.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Permit Log + Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "atb-material-handling-commerce",
+      "company_name": "ATB Material Handling",
+      "submarket": "LA Basin",
+      "hq_city": "Commerce, CA",
+      "address": "3019 Tanager Ave, Commerce, CA 90040",
+      "phone": "(323) 726-9424",
+      "contact_email": "sales@atbmh.com",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "Publishes 30\u201350% Used Savings Benchmark"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Push-Back",
+        "Drive-In",
+        "Cantilever",
+        "Structural"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Stamped seismic calcs + permitting coordination"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local Crew (Confirm W-2)",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1995"
+      },
+      "public_permit_proof": "Large West Coast Commerce stocking yard; carries Interlake, Frazier, Hannibal, Unarco.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "hammerhead-warehouse-aliso-viejo",
+      "company_name": "Hammerhead Warehouse Systems",
+      "submarket": "Orange County",
+      "hq_city": "Aliso Viejo, CA",
+      "address": "Aliso Viejo, CA (Orange County HQ)",
+      "phone": "(323) 628-8190",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Commercial)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Pallet Flow",
+        "Carton Flow",
+        "Cantilever",
+        "Mezzanine",
+        "Pick Modules"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Stamped PE seismic calcs + fire high-pile permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Dedicated Turnkey Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active OC Integrator"
+      },
+      "public_permit_proof": "Documented 2,000-position cold storage build in San Bernardino County completed in ~2 weeks; rack repair specialists.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "css-santa-ana",
+      "company_name": "Conveyor & Storage Solutions, Inc. (C&SS)",
+      "submarket": "Orange County",
+      "hq_city": "Santa Ana / San Diego, CA",
+      "address": "2030 E. 4th St, Suite 203-E, Santa Ana, CA",
+      "phone": "(877) 227-7235",
+      "contact_email": "sales@cssyes.com",
+      "service_metros": [
+        "Orange County",
+        "San Diego",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          100,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Mezzanine",
+        "Pick Modules",
+        "Conveyors"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Application engineering + building permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Certified Installers",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "730010",
+        "status": "Published CSLB #730010"
+      },
+      "public_permit_proof": "Founded 1992; Santa Ana & San Diego offices; niche in multi-level catwalks, automation & fast used-rack turnarounds.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB + Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "total-warehouse-anaheim",
+      "company_name": "Total Warehouse (OC Showroom)",
+      "submarket": "Orange County",
+      "hq_city": "Anaheim / Orange County, CA",
+      "address": "Anaheim / Orange County Branch, CA",
+      "phone": "Via site quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Flexible (Single Lots to 10k+ Pos)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "Verified Live Lot: ~$72/decked pos equip-only (1,250-pos OC lot)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Structural",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Carton Flow"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Project-scoped seismic engineering & OCFA permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Turnkey Crew (Confirm W-2)",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active OC Showroom"
+      },
+      "public_permit_proof": "Pricing transparency standout: publishes live bulk liquidation lots (e.g., 8,700-pos lot at $574,009; 11,000-pos Hannibal lot).",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Live Lot Pricing)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "raymond-west-ontario-oc",
+      "company_name": "Raymond West",
+      "submarket": "Inland Empire",
+      "hq_city": "Ontario & Orange County, CA",
+      "address": "Ontario, CA (IE) & Orange County Branches",
+      "phone": "(909) 930-9399",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles",
+        "San Diego"
+      ],
+      "project_minimum_usd": 25000,
+      "project_minimum_label": "$25k+ (Enterprise / Mid-Market)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          105,
+          170
+        ],
+        "used_selective": [
+          70,
+          115
+        ],
+        "basis": "SoCal Enterprise Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Double-Deep",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Carton Flow",
+        "Cantilever"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "NV",
+          "AZ",
+          "WA"
+        ],
+        "notes": "Full engineering, project management & safety inspections"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Major Regional Service Operation",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Major West Coast Dealer"
+      },
+      "public_permit_proof": "Pairs racking with forklifts, VNA fleet optimization, automation & equipment financing across IE and OC.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "ziglift-santa-fe-springs",
+      "company_name": "Ziglift Material Handling",
+      "submarket": "LA Basin",
+      "hq_city": "Santa Fe Springs & Rialto, CA",
+      "address": "12640 Allard St, Santa Fe Springs, CA 90670 (+ Rialto Yard)",
+      "phone": "(562) 407-5438",
+      "contact_email": "web@ziglift.com",
+      "service_metros": [
+        "Los Angeles",
+        "Inland Empire",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Cantilever",
+        "Conveyors"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Design, engineering & custom installs (e.g., Carson Interlake Mecalux)"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Turnkey Integrator Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 2002"
+      },
+      "public_permit_proof": "Dual yards in Santa Fe Springs (HQ) and Rialto (IE since 2019); specializes in complete warehouse liquidations.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website + Thomasnet)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "ocmh-santa-ana",
+      "company_name": "Orange County Material Handling (OCMH Inc.)",
+      "submarket": "Orange County",
+      "hq_city": "Santa Ana, CA",
+      "address": "Santa Ana, CA (Orange County Yard)",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire",
+        "San Diego"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "No Strict Minimum / Fast Delivery",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          90,
+          155
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Cantilever",
+        "Bulk Shelving",
+        "Wire Decking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "On-site layout & code consultation on large orders"
+      },
+      "turnkey_permitting_handled": "Drawings / Code Consultation",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Local Licensed Installer",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "1058665",
+        "status": "Verified CSLB #1058665"
+      },
+      "public_permit_proof": "Founded 2014; stocks 8\u201320 ft uprights and 48\u2013144 in beams locally in Santa Ana for fast OC turnaround.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB + Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "shelf-master-anaheim",
+      "company_name": "Shelf Master, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Anaheim, CA",
+      "address": "2837 E. Coronado St, Anaheim, CA 92806",
+      "phone": "(800) 847-4353",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Structural",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Cantilever",
+        "Wire Cages"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "High-pile storage permitting specialist"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Turnkey Systems Integrator",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1970 (10\u201349 Staff)"
+      },
+      "public_permit_proof": "55+ years in Anaheim; highlights SoCal high-pile storage permitting & custom security cages.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website + Thomasnet)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "southwest-mh-anaheim-miraloma",
+      "company_name": "Southwest Material Handling, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Anaheim & Mira Loma, CA",
+      "address": "4126 E. La Palma Ave, Anaheim 92807 & 10390 Nobel Ct, Mira Loma 91752",
+      "phone": "(714) 632-3730",
+      "contact_email": "info@swmhinc.com",
+      "service_metros": [
+        "Orange County",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          100,
+          170
+        ],
+        "used_selective": null,
+        "basis": "Frazier Structural & Selective Specialist"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Structural",
+        "Pallet Flow",
+        "Carton Flow",
+        "Forklifts"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Warehouse permits & material handling design"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Established Dealer Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1974"
+      },
+      "public_permit_proof": "50+ years in SoCal with dual OC (Anaheim) and IE (Mira Loma) branches; carries Frazier structural steel.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "amh-rack-corona-riverside",
+      "company_name": "American Material Handling & Design (AMH Rack)",
+      "submarket": "Inland Empire",
+      "hq_city": "Corona / Riverside, CA",
+      "address": "Inland Empire & Los Angeles Service Hub",
+      "phone": "(877) 860-5273",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Cantilever",
+        "Mezzanine",
+        "Bulk Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "PE seismic calcs (Structural Concepts Eng.) + SDC D/E/F special inspections"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active IE/LA Dealer"
+      },
+      "public_permit_proof": "Carries Mecalux & Interlake new/used; explicitly coordinates Redlands/IE building & fire submittals + safety inspections.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "mcmurray-stern-sfs",
+      "company_name": "McMurray Stern",
+      "submarket": "LA Basin",
+      "hq_city": "Santa Fe Springs, CA",
+      "address": "Santa Fe Springs, CA (SoCal HQ)",
+      "phone": "Via corporate quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire",
+        "San Diego"
+      ],
+      "project_minimum_usd": 50000,
+      "project_minimum_label": "$50k+ (Enterprise / Institutional)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          110,
+          180
+        ],
+        "used_selective": null,
+        "basis": "Enterprise / Institutional Integrator"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Density",
+        "Automated Storage",
+        "Mezzanine"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Full CA engineering & government/commercial permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          3,
+          5
+        ],
+        "factory_custom": [
+          6,
+          12
+        ]
+      },
+      "install_crew_type": "Enterprise Certified Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "C-61 (D-24) & D-34",
+        "license_number": "CA DGS Contract Verified",
+        "status": "Verified CA D-34"
+      },
+      "public_permit_proof": "Tier-1 commercial, aerospace, and institutional storage contractor; CA Dept. of General Services contract holder.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CA DGS / CSLB)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "jlb-installations-anaheim",
+      "company_name": "JLB Installations, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Anaheim, CA",
+      "address": "8790 E Cloudview Way, Anaheim, CA 92808",
+      "phone": "(818) 298-2915",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Inland Empire",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": 40000,
+      "project_minimum_label": "$40k+ (Enterprise DC Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile Warehouse Racking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Permitted enterprise high-pile installations"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active CA Permit Holder"
+      },
+      "public_permit_proof": "Verified enterprise DC permits: Fontana 68,353 sf @ 25'h, Ontario high-pile (Red Bull / Mizkan), Riverside Sycamore Canyon.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "performance-plus-anaheim",
+      "company_name": "Performance Plus Installation, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Anaheim, CA",
+      "address": "Anaheim, CA",
+      "phone": "Via directory lookup",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": 25000,
+      "project_minimum_label": "$25k+ (Observed Permits)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile Storage Racks"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Permitted commercial high-pile installs"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active CA Permit Holder"
+      },
+      "public_permit_proof": "Verified Dec 2025 $146,754 high-pile storage permit + multiple Santa Fe Springs bay installs.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "storage-solutions-ontario",
+      "company_name": "Storage Solutions",
+      "submarket": "Inland Empire",
+      "hq_city": "Ontario, CA",
+      "address": "Ontario, CA 91761",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County",
+        "National"
+      ],
+      "project_minimum_usd": 35000,
+      "project_minimum_label": "$35k+ (Mid-Market / Enterprise)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          100,
+          170
+        ],
+        "used_selective": null,
+        "basis": "SoCal Enterprise Benchmark"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Mezzanine",
+        "AS/RS",
+        "Automated Storage",
+        "Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "National"
+        ],
+        "notes": "Warehouse design, consulting & turnkey install"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Dedicated Integration Teams (50\u201399 Staff)",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1978"
+      },
+      "public_permit_proof": "Founded 1978 with Ontario, CA hub; full-scale pallet rack, mezzanine & AS/RS integration.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Thomasnet)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "pro-surplus-orange",
+      "company_name": "Pro Surplus, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Orange, CA",
+      "address": "Orange, CA 92867",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Bulk Shelving",
+        "Custom Fabrication"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Warehouse design & custom fabrication"
+      },
+      "turnkey_permitting_handled": "Drawings / Permit Coordination",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Local Crew (10\u201349 Staff)",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1985"
+      },
+      "public_permit_proof": "40+ years in Orange, CA; distributes new & used pallet racks with relocation, delivery & fabrication.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Thomasnet)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "atlas-racks-systems-la",
+      "company_name": "Atlas Racks Systems",
+      "submarket": "LA Basin",
+      "hq_city": "Los Angeles, CA",
+      "address": "1730 E 43rd St, Los Angeles, CA",
+      "phone": "(213) 247-1479",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Inland Empire",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Pallet Flow",
+        "Mezzanine",
+        "Cantilever",
+        "Boltless Shelving",
+        "Tube Racks"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Custom layout & installation across 100-mile LA radius"
+      },
+      "turnkey_permitting_handled": "Confirm w/ Desk",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local Crew (Mon\u2013Sat)",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active LA Yard"
+      },
+      "public_permit_proof": "Local Los Angeles hub serving Vernon, City of Industry, Santa Fe Springs & Ontario.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "warehouse-solutions-sd-la",
+      "company_name": "Warehouse Solutions, Inc.",
+      "submarket": "San Diego",
+      "hq_city": "San Diego, CA (+ LA Used Yard)",
+      "address": "San Diego HQ (Used Pickup Yard in Los Angeles, CA)",
+      "phone": "(619) 723-7930",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "San Diego",
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Repairs to Full Builds)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Cantilever",
+        "Rack Repair",
+        "Wire Decking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Seismic safety inspections & building permit assistance"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "CA Licensed Contractor Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "CA Licensed Contractor",
+        "license_number": "Confirm # w/ Desk",
+        "status": "Published CA Licensed"
+      },
+      "public_permit_proof": "Strong San Diego & South OC track record (e.g., San Clemente, El Cajon); holds used rack stock in Los Angeles for pickup.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "san-diego-pallet-racking-el-cajon",
+      "company_name": "San Diego Pallet Racking",
+      "submarket": "San Diego",
+      "hq_city": "El Cajon, CA",
+      "address": "1850 John Towers Ave, El Cajon, CA 92020",
+      "phone": "(619) 432-6664",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "San Diego",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Flexible / Local Yard Stock",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Mezzanine",
+        "Heavy Duty Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Rack safety inspections & compliance layout"
+      },
+      "turnkey_permitting_handled": "Confirm w/ Desk",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Local San Diego Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active SD Yard"
+      },
+      "public_permit_proof": "In-stock new & used yard in El Cajon; offers installation, safety inspections & low-downtime removals.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "premier-warehouse-equipment-ie",
+      "company_name": "Premier Warehouse Equipment",
+      "submarket": "Inland Empire",
+      "hq_city": "Inland Empire, CA",
+      "address": "Inland Empire, CA (Est. 1991)",
+      "phone": "(909) 856-5110",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County",
+        "Los Angeles"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Financing Available)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Mezzanine",
+        "Cantilever",
+        "Conveyors",
+        "Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Engineering & building permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local IE Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Established 1991"
+      },
+      "public_permit_proof": "35+ years operating across IE, OC, LA; offers commercial equipment financing.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "racforce-chino",
+      "company_name": "Racforce",
+      "submarket": "Inland Empire",
+      "hq_city": "Chino, CA",
+      "address": "Chino / Inland Empire, CA",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "VNA / Narrow-Aisle",
+        "High-Density"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "AutoCAD, high-pile fire code & AQMD consulting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Turnkey Integrator Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active Chino Specialist"
+      },
+      "public_permit_proof": "Watson Industrial Park Chino specialist; rare AQMD warehouse indirect-source + fire code compliance consulting.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "lean-mh-los-angeles",
+      "company_name": "Lean Material Handling (Lean Inc.)",
+      "submarket": "LA Basin",
+      "hq_city": "Los Angeles / Long Beach, CA",
+      "address": "Los Angeles Metro, CA",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Push-Back",
+        "Drive-In",
+        "Cantilever",
+        "Mezzanine"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "CA-certified structural engineers + LADBS/Long Beach permits"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          9
+        ]
+      },
+      "install_crew_type": "Certified Install Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active LA/Port Integrator"
+      },
+      "public_permit_proof": "Explicit LADBS and City of Long Beach building & fire department high-pile permitting workflows.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "la-pallet-rack-wesco",
+      "company_name": "Los Angeles Pallet Rack (Warehouse Equipment & Supplies Co.)",
+      "submarket": "LA Basin",
+      "hq_city": "Los Angeles, CA",
+      "address": "Los Angeles, CA (Serves LA, OC, IE)",
+      "phone": "(213) 715-0940",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (New Steel Only)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "New Seismic Steel Only"
+      },
+      "inventory_model": "New Stocking Dealer",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Push-Back",
+        "Pallet Flow",
+        "Drive-In",
+        "Cantilever",
+        "Carton Flow"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Free CAD layout + permit support"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Phased Live-Warehouse Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active LA Dealer"
+      },
+      "public_permit_proof": "Specializes in new-steel-only builds and phased installations around live warehouse receiving schedules.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "all-rack-solutions-la",
+      "company_name": "All Rack Solutions",
+      "submarket": "LA Basin",
+      "hq_city": "Los Angeles, CA",
+      "address": "Los Angeles / SoCal",
+      "phone": "(323) 263-7225",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Flexible (Expansions & Resets)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          90,
+          155
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "Used Expansion & Reset Specialist"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Expansions",
+        "Reconfigurations",
+        "Replacement Bays"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Installation & reset support"
+      },
+      "turnkey_permitting_handled": "Confirm w/ Desk",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Local Crew (30 yrs exp)",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "30 Yrs Operating"
+      },
+      "public_permit_proof": "Focuses on cost-conscious used rack expansions, matching legacy OEM teardrop brands, and bay resets.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "socal-pallet-rack-ie",
+      "company_name": "SoCal Pallet Rack",
+      "submarket": "Inland Empire",
+      "hq_city": "Inland Empire / LA / OC, CA",
+      "address": "Southern California Service Fleet",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Flexible (Install / Dismantle)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          90,
+          150
+        ],
+        "used_selective": [
+          60,
+          100
+        ],
+        "basis": "Install-Only & Phased Crew Specialist"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Cantilever",
+        "Warehouse Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Installs to buyer's stamped seismic drawings"
+      },
+      "turnkey_permitting_handled": "Install to Buyer Plans",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          3,
+          6
+        ]
+      },
+      "install_crew_type": "Dedicated Install & Dismantle Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active SoCal Crew"
+      },
+      "public_permit_proof": "Key buyer filter: explicitly accepts customer-supplied / third-party purchased steel + phased live-warehouse installs.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "accurate-installations-oc",
+      "company_name": "Accurate Installations, Inc.",
+      "submarket": "Orange County",
+      "hq_city": "Orange County, CA",
+      "address": "Anaheim / Irvine / Fullerton Service Corridor",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Density",
+        "Custom Warehouse Storage"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Design, layout & permitting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local Turnkey Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active OC Installer"
+      },
+      "public_permit_proof": "Full-lifecycle OC/LA/IE installer covering buy/sell, design, permitting & warehouse relocations.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "city-of-industry-pallet-racking",
+      "company_name": "City of Industry Pallet Racking",
+      "submarket": "LA Basin",
+      "hq_city": "City of Industry, CA",
+      "address": "City of Industry, CA",
+      "phone": "Via quote desk",
+      "contact_email": "info@cityofindustrypalletracking.com",
+      "service_metros": [
+        "Los Angeles",
+        "Inland Empire",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "Publishes Grade A / Grade B Used Grading"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Cantilever",
+        "Mezzanine"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Design, seismic anchoring & RMI/OSHA inspections"
+      },
+      "turnkey_permitting_handled": "Drawings / Permit Coordination",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active SGV Yard"
+      },
+      "public_permit_proof": "Publishes transparent Grade A / Grade B used-rack inspection grades (Interlake, Ridg-U-Rak, Speedrack, Husky).",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "inland-empire-pallet-racking",
+      "company_name": "Inland Empire Pallet Racking",
+      "submarket": "Inland Empire",
+      "hq_city": "Inland Empire, CA",
+      "address": "Inland Empire Logistics Corridor, CA",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          55,
+          100
+        ],
+        "basis": "Local Liquidation Stock (40\u201360% Below New)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Push-Back",
+        "Pallet Flow",
+        "Cantilever"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Installation & inspection support"
+      },
+      "turnkey_permitting_handled": "Confirm w/ Desk",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local IE Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active IE Liquidation Dealer"
+      },
+      "public_permit_proof": "Sources local SoCal warehouse liquidations for fast-ship used teardrop and structural steel.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "racksource-socal",
+      "company_name": "RackSource, Inc.",
+      "submarket": "LA Basin",
+      "hq_city": "Southern California",
+      "address": "Southern California Will-Call Yard",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "No Minimum (Free Will-Call Pickup)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          60,
+          105
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "New + Used Local Yard",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Structural",
+        "Cantilever",
+        "Conveyors"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [
+          "CA"
+        ],
+        "notes": "Free consultations + bonded/insured installers"
+      },
+      "turnkey_permitting_handled": "Confirm w/ Desk",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Bonded & Insured Installers",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active SoCal Yard"
+      },
+      "public_permit_proof": "Asset recovery (buys existing racks) + free flatbed will-call pickup; stocks Interlake, Sturdi-Built, Ridg-U-Rak.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "rackusa-la-oc",
+      "company_name": "RackUSA",
+      "submarket": "LA Basin",
+      "hq_city": "Los Angeles / Orange County, CA",
+      "address": "LA / OC Corridor",
+      "phone": "Via corporate quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": 25000,
+      "project_minimum_label": "$25k+ (Manufacturer-Direct)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": null,
+        "basis": "MHI R-Mark Certified Manufacturer-Direct"
+      },
+      "inventory_model": "New Stocking Dealer",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Engineered Seismic Racking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "MHI R-Mark seismic engineering support"
+      },
+      "turnkey_permitting_handled": "Drawings / Permit Coordination",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Certified Seismic Install",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "MHI R-Mark Manufacturer",
+        "license_number": "Pending Desk Audit",
+        "status": "54 Yrs Operating"
+      },
+      "public_permit_proof": "54 years in business; MHI R-Mark certified manufacturing pedigree serving LA/OC corridors.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "forklift-market-hub-ie",
+      "company_name": "Forklift Market Hub",
+      "submarket": "Inland Empire",
+      "hq_city": "Ontario / Riverside, CA",
+      "address": "Inland Empire (Ontario / Riverside / Corona / Perris)",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Orange County"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Pile Storage Systems"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Local IE building + fire high-pile permitting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Local IE Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active IE Specialist"
+      },
+      "public_permit_proof": "Publishes city-specific permit workflows for Ontario, Riverside, Corona, and Perris warehouses.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "pro-material-handling-oc",
+      "company_name": "Pro Material Handling",
+      "submarket": "Orange County",
+      "hq_city": "Orange County, CA",
+      "address": "Orange County, CA",
+      "phone": "Via quote desk",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Pallet Flow",
+        "Warehouse Racking Systems"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Licensed OC warehouse solutions"
+      },
+      "turnkey_permitting_handled": "Drawings / Permit Coordination",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "Licensed Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active OC Dealer"
+      },
+      "public_permit_proof": "Dedicated Orange County pallet racking and pallet flow systems provider.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "xy-world-fontana",
+      "company_name": "XY World Industrial",
+      "submarket": "Inland Empire",
+      "hq_city": "Fontana, CA",
+      "address": "Fontana, CA (Local Distribution Warehouse)",
+      "phone": "(626) 788-9489",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County",
+        "National"
+      ],
+      "project_minimum_usd": 10000,
+      "project_minimum_label": "Volume / Pallet-Qty Supply",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          65,
+          105
+        ],
+        "used_selective": null,
+        "basis": "Equipment-Only Wholesale Yard (No Install Crew)"
+      },
+      "inventory_model": "Wholesale / Supply Yard Only",
+      "local_yard": true,
+      "racking_systems_supported": [
+        "Selective",
+        "Wire Decking",
+        "Upright Frames",
+        "Step Beams",
+        "Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": false,
+        "states": [],
+        "notes": "Wholesale material supply; pair with CA D-34 installer"
+      },
+      "turnkey_permitting_handled": "Supply Only (Buyer Handles)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          1
+        ],
+        "factory_custom": [
+          4,
+          6
+        ]
+      },
+      "install_crew_type": "Supply Only",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Wholesale Equipment Supplier",
+        "license_number": "N/A (Material Supply)",
+        "status": "Active Fontana Warehouse"
+      },
+      "public_permit_proof": "Fast LTL & local pickup from Fontana warehouse; volume trade pricing for installers and direct warehouse buyers.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "pacific-west-systems-mentone",
+      "company_name": "Pacific West Systems, Inc.",
+      "submarket": "Inland Empire",
+      "hq_city": "Mentone, CA",
+      "address": "Mentone, CA (San Bernardino County)",
+      "phone": "Via directory lookup",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire"
+      ],
+      "project_minimum_usd": 50000,
+      "project_minimum_label": "Confirm Active 2027 Desk",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": null,
+        "basis": "SoCal Seismic Benchmark (Pending Desk Confirm)"
+      },
+      "inventory_model": "Turnkey Licensed Installer",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Large-Scale Pallet Racking"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Permitted IE warehouse rack contractor"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Licensed Commercial Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Permit History",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Permit History Verified"
+      },
+      "public_permit_proof": "Verified $679,982 Bloomington, CA permitted pallet rack installation.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "wize-solutions-ca",
+      "company_name": "Wize Solutions",
+      "submarket": "Regional / Traveling",
+      "hq_city": "National HQ (CA Licensed Crews)",
+      "address": "National Integrator \u2014 Active CA Enterprise Permits",
+      "phone": "Via corporate desk",
+      "contact_email": "Via corporate desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County",
+        "National"
+      ],
+      "project_minimum_usd": 100000,
+      "project_minimum_label": "$100k+ (Enterprise Fulfillment DCs)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          105,
+          175
+        ],
+        "used_selective": null,
+        "basis": "Enterprise DC Turnkey Benchmark"
+      },
+      "inventory_model": "Regional / Traveling Crew",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "High-Bay VNA",
+        "Pick Modules",
+        "Automation"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "National"
+        ],
+        "notes": "Enterprise engineering & permitting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          3,
+          5
+        ],
+        "factory_custom": [
+          6,
+          12
+        ]
+      },
+      "install_crew_type": "National Traveling Enterprise Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "Verified via Municipal Permits",
+        "status": "Active CA License"
+      },
+      "public_permit_proof": "Verified 2025 $1.35M build (623 bays / 52,500 sf) + 2024 Ontario 57,375 sf @ 24'h permit.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Municipal Permit Log)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "upright-installations-national",
+      "company_name": "Upright Installations",
+      "submarket": "Regional / Traveling",
+      "hq_city": "National HQ (Traveling CA Crews)",
+      "address": "928 E Goodman Rd (National \u2014 No Local SoCal Yard)",
+      "phone": "(901) 482-6515",
+      "contact_email": "orlando@uprightinstaller.com",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County",
+        "National"
+      ],
+      "project_minimum_usd": 50000,
+      "project_minimum_label": "$50k+ (Large DCs & Teardowns)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "24\u201348 Hr Firm Bay Quote"
+      },
+      "inventory_model": "Regional / Traveling Crew",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "VNA",
+        "Mezzanine",
+        "Conveyors",
+        "AGV / Automation"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "National"
+        ],
+        "notes": "Stamped drawings, seismic calcs & IE permit submittals"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          4
+        ],
+        "factory_custom": [
+          6,
+          10
+        ]
+      },
+      "install_crew_type": "Traveling National Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB # Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Published Licensed & Insured"
+      },
+      "public_permit_proof": "Specializes in 1M+ sq ft Inland Empire cross-dock DCs, high-bay VNA, automation & teardown buybacks.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "speedrack-west-regional",
+      "company_name": "Speedrack West",
+      "submarket": "Regional / Traveling",
+      "hq_city": "Oregon HQ (+ OC Field Crews)",
+      "address": "West Coast Regional Distributor w/ Orange County Crews",
+      "phone": "(503) 640-5666",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Orange County",
+        "Los Angeles",
+        "Inland Empire",
+        "West Coast"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Online Builder Pricing / Flexible",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          160
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "Publishes Online Rack Builder Pricing"
+      },
+      "inventory_model": "Regional / Traveling Crew",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Cantilever",
+        "Drive-In",
+        "Push-Back",
+        "Mezzanine"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "OR",
+          "WA"
+        ],
+        "notes": "Active CA seismic engineering & OC field crews"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          1,
+          2
+        ],
+        "factory_custom": [
+          4,
+          7
+        ]
+      },
+      "install_crew_type": "Regional + Local OC Field Crews",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB # Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active West Coast Distributor"
+      },
+      "public_permit_proof": "3\u20135 day standard delivery to Anaheim/OC; rare interactive online pallet rack pricing estimator.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "lenokers-portland-ca",
+      "company_name": "Lenokers",
+      "submarket": "Regional / Traveling",
+      "hq_city": "Portland, OR (CA Traveling Crew)",
+      "address": "7807 SE 82nd Ave, Portland, OR (24\u201348 hr CA Site Visit)",
+      "phone": "(971) 337-6608",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Los Angeles",
+        "Orange County",
+        "Inland Empire",
+        "West Coast"
+      ],
+      "project_minimum_usd": 0,
+      "project_minimum_label": "No Minimum Order (Takes Permit-Only)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          155
+        ],
+        "used_selective": [
+          65,
+          110
+        ],
+        "basis": "Regional Ship + Own Install Crew"
+      },
+      "inventory_model": "Regional / Traveling Crew",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Cantilever",
+        "Drive-In",
+        "Push-Back"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA",
+          "OR",
+          "WA"
+        ],
+        "notes": "Handles LADBS permits; also accepts permit-only scopes"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "W-2 Traveling Crew",
+      "decommission_buyback_offered": false,
+      "customer_supplied_install": true,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Pending CSLB # Confirm",
+        "license_number": "Pending Desk Audit",
+        "status": "Active West Coast Installer"
+      },
+      "public_permit_proof": "Unique flexibility: zero minimum order, installs customer-supplied steel, and accepts permit-only engineering jobs.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (Website)",
+        "tier": "Tier 2"
+      }
+    },
+    {
+      "id": "rack-man-sacramento-ca",
+      "company_name": "Rack Man (Sacramento Rack & Shelving)",
+      "submarket": "Regional / Traveling",
+      "hq_city": "Sacramento, CA (Statewide CA)",
+      "address": "Sacramento, CA \u2014 Statewide Delivery & Install",
+      "phone": "(916) 444-7225",
+      "contact_email": "Via quote desk",
+      "service_metros": [
+        "Inland Empire",
+        "Los Angeles",
+        "Orange County",
+        "Northern CA"
+      ],
+      "project_minimum_usd": null,
+      "project_minimum_label": "Confirm w/ Desk (Statewide)",
+      "installed_cost_per_pallet_pos": {
+        "new_selective": [
+          95,
+          165
+        ],
+        "used_selective": [
+          65,
+          115
+        ],
+        "basis": "Statewide CA Seismic Benchmark"
+      },
+      "inventory_model": "Regional / Traveling Crew",
+      "local_yard": false,
+      "racking_systems_supported": [
+        "Selective",
+        "Drive-In",
+        "Cantilever",
+        "Mezzanine",
+        "Shelving"
+      ],
+      "in_house_pe_seismic_stamp": {
+        "available": true,
+        "states": [
+          "CA"
+        ],
+        "notes": "Statewide California code & permitting"
+      },
+      "turnkey_permitting_handled": "Full City + Fire Marshal (HPS)",
+      "typical_lead_time_weeks": {
+        "in_stock": [
+          2,
+          3
+        ],
+        "factory_custom": [
+          5,
+          8
+        ]
+      },
+      "install_crew_type": "CA Licensed Crew",
+      "decommission_buyback_offered": true,
+      "customer_supplied_install": false,
+      "state_license_verified": {
+        "state": "CA",
+        "license_class": "Active CA Contractor",
+        "license_number": "918496",
+        "status": "Verified CSLB #918496"
+      },
+      "public_permit_proof": "Published CSLB License #918496; delivers and installs commercial pallet racking statewide across CA.",
+      "verification_meta": {
+        "last_verified": "2026-12-13",
+        "method": "Public Audit (CSLB + Website)",
+        "tier": "Tier 2"
+      }
+    }
+  ]
+}
